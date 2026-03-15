@@ -1,0 +1,52 @@
+---
+layout: layouts/base.njk
+pageTitle: "Estate Sales & Auction Houses in Schuylkill County, PA"
+description: "Find estate sale companies and auction houses serving Schuylkill County, Pennsylvania. Estate liquidation, antique auctions, and more."
+---
+
+<div class="container">
+  {% set breadcrumbs = [{label: "Estate Sales & Auctions"}] %}
+  {% include "components/breadcrumbs.njk" %}
+
+  <h1>Estate Sales & Auction Houses</h1>
+  <p class="page-intro">
+    Whether you're settling an estate or hunting for deals, these auction houses and estate sale companies serve the Schuylkill County area. Listings update frequently — check their websites for upcoming sales and auction calendars.
+  </p>
+
+  {% set items = businesses.byCategory["estate-sales"].items %}
+  {% for group in items | by_city %}
+    <div class="city-section">
+      <h2>{{ group.city }}</h2>
+      <div class="card-grid">
+        {% for item in group.items %}
+          {% include "components/listing-card.njk" %}
+        {% endfor %}
+      </div>
+    </div>
+  {% endfor %}
+
+  <div class="section">
+    <h2>Thinking About Selling?</h2>
+    <p class="page-intro">
+      If you have antiques, furniture, or a full estate to sell, check our <a href="/guides/selling-antiques-consignment-guide/">guide to selling antiques in the Coal Region</a> for advice on consignment, dealers, estate sales, and more.
+    </p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Estate Sales & Auction Houses serving Schuylkill County, PA",
+  "numberOfItems": {{ items.length }},
+  "itemListElement": [
+    {% for item in items %}
+    {
+      "@type": "ListItem",
+      "position": {{ loop.index }},
+      "url": "{{ site.url }}{{ item.url }}"
+    }{% if not loop.last %},{% endif %}
+    {% endfor %}
+  ]
+}
+</script>

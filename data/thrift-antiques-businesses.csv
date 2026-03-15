@@ -1,0 +1,31 @@
+name,category,tier,address,city,zip,phone,email,website,lat,lng,google_rating,google_review_count,business_status,google_maps_url,owner_name,business_structure,chain_affiliation,is_independent,website_quality_score,data_source,last_verified,notes
+Curious Goods Antiques,antique_shop,1,1942 W Market St,Pottsville,17901,(570) 628-3084,,,,,,,,,,,yes,,web_search,2026-03-15,
+Golden Years Antiques,antique_shop,1,1413 W Market St,Pottsville,17901,(570) 581-8027,,,,,,,,,,,yes,,web_search,2026-03-15,
+The Market at Fairlane Village,antique_shop,1,7211 Fairlane Village Mall,Pottsville,17901,(570) 429-1563,,https://www.themarketschuylkill.com,,,,,,,,,,yes,,web_search,2026-03-15,Antiques and vintage collectibles and handmade crafts
+Marguerite's Antiques & Collectibles,antique_shop,1,8 S Centre St,Pottsville,17901,(570) 628-3350,,,,,,,,,,,yes,,web_search,2026-03-15,Over 5000 sq ft of retail space
+Tink's Antiques,antique_shop,1,28 S Railroad St,Tamaqua,18252,(570) 449-2094,,https://www.tinksantiques.com,,,,,,,,,,yes,,web_search,2026-03-15,Open Fri-Sun 11am-5pm; vintage decor and collectibles and handmade goods
+Vintage 61 Storehouse,antique_shop,1,1070 Centre Tpke,Orwigsburg,17961,(570) 968-4720,,https://www.vintage61storehouse.com,,,,,,,,,,yes,,web_search,2026-03-15,25+ vendors in 20000+ sq ft building; antiques and collectibles and crafts
+Hidden Treasures,antique_shop,1,113 E Tammany St,Orwigsburg,17961,(570) 640-2565,,,,,,,,,,,yes,,web_search,2026-03-15,Antiques and secondhand goods
+Anna's Antiques,antique_shop,1,818 W Pine St,Frackville,17931,(570) 874-2094,,,,,,,,,,,yes,,web_search,2026-03-15,
+Century House Antiques,antique_shop,1,936 Deturksville Rd,Pine Grove,17963,(570) 345-8363,,https://centuryhouseantiques.square.site,,,,,,,,,,yes,,web_search,2026-03-15,Open Tue-Sun
+Mike's Coins & Antiques,antique_shop,1,8 E Pottsville St,Pine Grove,17963,(570) 345-3384,,https://mikescoinsandantiques.net,,,,,,,,,,yes,,web_search,2026-03-15,Coins and antiques and collectibles and comic books
+Hamburg Antiques Center,antique_shop,1,20 S 4th St,Hamburg,19526,(484) 665-3636,,,,,,,,,,,yes,,web_search,2026-03-15,Multi-dealer antique center in historic downtown Hamburg
+Caledonia Antiques,antique_shop,1,114 N Main St,Shenandoah,17976,(570) 462-4494,,,,,,,,,,,yes,,web_search,2026-03-15,Buys and sells estates and collectibles
+Studio 895,antique_shop,1,1138 Summer Valley Rd,New Ringgold,17960,(570) 527-1764,,https://www.studio895.net,,,,,,,,,,yes,,web_search,2026-03-15,Antiques and primitives and custom furniture; two full floors
+County Seat Old,antique_shop,1,419 E Market St,Orwigsburg,17961,,,,,,,,,,,,yes,,web_search,2026-03-15,
+The What Not Shop,antique_shop,1,27 W Main St,Girardville,17935,,,,,,,,,,,,yes,,web_search,2026-03-15,
+Goodwill Store & Donation Center,thrift_store,1,1544 Route 61 Hwy S,Pottsville,17901,(570) 385-6892,,https://www.yourgoodwill.org,,,,,,,,Goodwill Keystone Area,no,,web_search,2026-03-15,Mon-Sat 9am-8pm and Sun 11am-4pm; clothing and household goods and books
+The Salvation Army Thrift Store,thrift_store,1,206 N Centre St,Pottsville,17901,(570) 628-3552,,,,,,,,,,,no,,web_search,2026-03-15,Mon-Fri 9am-5pm
+New Life Thrift Store,thrift_store,1,310 N Centre St,Pottsville,17901,(570) 622-4525,,,,,,,,,,,yes,,web_search,2026-03-15,501(c)(3) nonprofit; helps those in need year-round
+Helping Hands Thrift Stores,thrift_store,1,1005 Centre St,Ashland,17921,(570) 875-2944,,,,,,,,,,,yes,,web_search,2026-03-15,Tue-Fri 10am-5pm
+Expressions,thrift_store,1,114 N Main St,Shenandoah,17976,(570) 462-6252,,,,,,,,,,,yes,,web_search,2026-03-15,M-F 8am-4pm; thrift and consignment
+Life's 2nd Hand Treasures,thrift_store,1,217 S Center St,Tamaqua,18252,(570) 225-7116,,,,,,,,,,,yes,,web_search,2026-03-15,Mon-Sat 8am-5pm; 501(c)(3) nonprofit operated by Access Services
+The Big Catch,thrift_store,1,614 PA-183,Schuylkill Haven,17972,(570) 739-1006,,https://bigcatchstore.com,,,,,,,,,,yes,,web_search,2026-03-15,10000+ sq ft; antiques and furniture and thrift; small cafe on site
+The White Pear Formal Boutique,consignment,1,20 W Main St,Schuylkill Haven,17972,(570) 581-8221,,https://www.whitepearbridal.com,,,,,,,,,,yes,,web_search,2026-03-15,Formal consignment boutique est. 2010; 4000+ dresses in inventory
+Rough and Tumble Vintage,consignment,1,122 S Margaretta St,Schuylkill Haven,17972,,,https://www.roughandtumblevintage.com,,,,,,,,,,yes,,web_search,2026-03-15,Hand-dyed vintage clothing for men and women
+Renninger's Farmers Market & Flea Market,flea_market,1,1 Renninger's Way,Schuylkill Haven,17972,(570) 385-3720,,https://renningers.net,,,,,,,,,,yes,,web_search,2026-03-15,Open 80+ years; Sat 8am-1pm and Sun 8am-2pm; antiques and produce and collectibles
+Hometown Farmers Market,flea_market,1,125 Mahanoy Ave Rte 54,Tamaqua,18252,(570) 668-2630,,https://hometownfarmmkt.com,,,,,,,,,,yes,,web_search,2026-03-15,Open since 1950; Wednesdays 8am-7pm year-round; 300+ vendors on 15 acres
+Steel Pony Vintage & More,vintage_specialty,1,214 E Independence St,Orwigsburg,17961,,,https://www.steelponyvintage.com,,,,,,,,,,yes,,web_search,2026-03-15,Curated vintage and antique pieces in downtown Orwigsburg
+Carnaby Vintage,vintage_specialty,1,500 N Center St,Pottsville,17901,,,,,,,,,,,,yes,,web_search,2026-03-15,Vintage clothing and accessories
+Wagner Auction Services,estate_sales,1,,Hamburg,19526,(610) 741-3828,,https://wagnerauctioneers.com,,,,,,,,,,yes,,web_search,2026-03-15,48 years experience; serves Berks and Schuylkill and Lehigh counties; estate and antique auctions
+Attic to Auction,estate_sales,1,,Exeter Township,19606,(484) 941-2123,,https://attictoauction.com,,,,,,,,,,yes,,web_search,2026-03-15,30+ years in auction industry; serves Schuylkill and surrounding counties; free consultations

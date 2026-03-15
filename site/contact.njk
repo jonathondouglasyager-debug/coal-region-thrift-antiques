@@ -1,0 +1,15 @@
+---
+layout: layouts/base.njk
+pageTitle: "Contact Us"
+description: "Looking for a specific antique, thrift store, or flea market in Schuylkill County? We can help point you in the right direction."
+---
+
+<div class="container">
+  {% set breadcrumbs = [{label: "Contact"}] %}
+  {% include "components/breadcrumbs.njk" %}
+
+  <h1>Contact Us</h1>
+  {% include "components/contact-form.njk" %}
+</div>
+
+<script src="/js/form.js" defer></script>

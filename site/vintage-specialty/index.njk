@@ -1,0 +1,45 @@
+---
+layout: layouts/base.njk
+pageTitle: "Vintage & Specialty Shops in Schuylkill County, PA"
+description: "Find vintage clothing, specialty collectibles, vinyl records, and retro shops in Schuylkill County, Pennsylvania."
+---
+
+<div class="container">
+  {% set breadcrumbs = [{label: "Vintage & Specialty"}] %}
+  {% include "components/breadcrumbs.njk" %}
+
+  <h1>Vintage & Specialty Shops in Schuylkill County</h1>
+  <p class="page-intro">
+    Beyond traditional antiques and thrift, the Coal Region has shops specializing in vintage clothing, curated collections, and unique specialty items. These are the places where you find something you didn't know you were looking for.
+  </p>
+
+  {% set items = businesses.byCategory["vintage-specialty"].items %}
+  {% for group in items | by_city %}
+    <div class="city-section">
+      <h2>{{ group.city }}</h2>
+      <div class="card-grid">
+        {% for item in group.items %}
+          {% include "components/listing-card.njk" %}
+        {% endfor %}
+      </div>
+    </div>
+  {% endfor %}
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Vintage & Specialty Shops in Schuylkill County, PA",
+  "numberOfItems": {{ items.length }},
+  "itemListElement": [
+    {% for item in items %}
+    {
+      "@type": "ListItem",
+      "position": {{ loop.index }},
+      "url": "{{ site.url }}{{ item.url }}"
+    }{% if not loop.last %},{% endif %}
+    {% endfor %}
+  ]
+}
+</script>

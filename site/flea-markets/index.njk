@@ -1,0 +1,51 @@
+---
+layout: layouts/base.njk
+pageTitle: "Flea Markets in Schuylkill County, PA"
+description: "Find flea markets and swap meets in Schuylkill County, Pennsylvania. Days, hours, and details for every market in the Coal Region."
+---
+
+<div class="container">
+  {% set breadcrumbs = [{label: "Flea Markets"}] %}
+  {% include "components/breadcrumbs.njk" %}
+
+  <h1>Flea Markets in Schuylkill County</h1>
+  <p class="page-intro">
+    Flea markets are a Coal Region tradition. Check the schedules below carefully — most operate on specific days of the week or seasonally. Arrive early for the best finds.
+  </p>
+
+  {% set items = businesses.byCategory["flea-markets"].items %}
+  {% for group in items | by_city %}
+    <div class="city-section">
+      <h2>{{ group.city }}</h2>
+      <div class="card-grid">
+        {% for item in group.items %}
+          {% include "components/listing-card.njk" %}
+        {% endfor %}
+      </div>
+    </div>
+  {% endfor %}
+
+  <div class="section">
+    <p class="page-intro">
+      Looking for a complete schedule? Check our <a href="/guides/flea-market-calendar-schuylkill-county/">Flea Market Calendar</a> for dates, hours, and what each market is known for.
+    </p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Flea Markets in Schuylkill County, PA",
+  "numberOfItems": {{ items.length }},
+  "itemListElement": [
+    {% for item in items %}
+    {
+      "@type": "ListItem",
+      "position": {{ loop.index }},
+      "url": "{{ site.url }}{{ item.url }}"
+    }{% if not loop.last %},{% endif %}
+    {% endfor %}
+  ]
+}
+</script>

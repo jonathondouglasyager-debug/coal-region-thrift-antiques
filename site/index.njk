@@ -1,0 +1,56 @@
+---
+layout: layouts/base.njk
+pageTitle: "Antique Shops, Thrift Stores & Flea Markets in Schuylkill County, PA"
+description: "Discover antique shops, thrift stores, flea markets, and vintage finds across Schuylkill County, Pennsylvania. A community directory for treasure hunters in the Coal Region."
+---
+
+<div class="container">
+  <h1>Discover Hidden Treasures in Pennsylvania's Coal Region</h1>
+  <p class="page-intro">
+    Antique shops, thrift stores, flea markets, and vintage finds across Schuylkill County. The Coal Region has been a treasure hunter's paradise for decades. From multi-dealer antique malls to church basement thrift sales, there's always something waiting to be found.
+  </p>
+
+  {% include "components/featured-listings.njk" %}
+
+  <div class="card-grid" style="grid-template-columns: repeat(2, 1fr);">
+    {% for cat in businesses.categories %}
+      <a href="/{{ cat.slug }}/" class="category-card">
+        <span class="count">{{ cat.items.length }}</span>
+        <span class="label">{{ cat.label }}</span>
+      </a>
+    {% endfor %}
+  </div>
+
+  <div class="section">
+    <h2>Browse by Town</h2>
+    <div class="city-links">
+      {% for city in businesses.cities %}
+        {% if city.items.length >= 1 %}
+          <a href="/{{ city.slug }}/">{{ city.name }} ({{ city.items.length }})</a>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Planning a Day Trip?</h2>
+    <p class="page-intro">
+      People drive from Philadelphia, the Lehigh Valley, and beyond to browse the antique shops and flea markets along Route 61 and throughout Schuylkill County's small towns. Whether you're a serious collector or just love a good deal, the Coal Region won't disappoint.
+    </p>
+    <div class="city-links">
+      <a href="/guides/antique-shopping-guide-coal-region/">Antique Shopping Guide</a>
+      <a href="/guides/thrift-store-tips-coal-region/">Thrift Store Tips</a>
+      <a href="/guides/flea-market-calendar-schuylkill-county/">Flea Market Calendar</a>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "{{ site.title }}",
+  "url": "{{ site.url }}",
+  "description": "{{ site.description }}"
+}
+</script>

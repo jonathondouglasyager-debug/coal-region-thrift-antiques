@@ -1,0 +1,50 @@
+<div class="form-section">
+  <h2>Looking for Something Specific?</h2>
+  <p class="page-intro">Tell us what you're searching for and we'll point you in the right direction. Whether it's a specific antique, a great thrift store, or the next flea market — we know the Coal Region.</p>
+
+  <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="contact-form">
+    <p class="sr-only">
+      <label>Don't fill this out: <input name="bot-field"></label>
+    </p>
+
+    <div class="form-group">
+      <label for="name">Your Name</label>
+      <input type="text" id="name" name="name" required>
+    </div>
+
+    <div class="form-group">
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone">
+    </div>
+
+    <div class="form-group">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+    </div>
+
+    <div class="form-group">
+      <label for="interest">What are you looking for?</label>
+      <select id="interest" name="interest">
+        <option value="">Select one...</option>
+        <option value="antiques">Antique Shops</option>
+        <option value="thrift">Thrift Stores</option>
+        <option value="consignment">Consignment Shops</option>
+        <option value="flea-markets">Flea Markets</option>
+        <option value="vintage">Vintage & Specialty</option>
+        <option value="estate-sales">Estate Sales</option>
+        <option value="other">Other</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label for="message">Tell us more</label>
+      <textarea id="message" name="message" rows="4"></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Send Message</button>
+  </form>
+
+  <div class="form-success" id="form-success">
+    <p><strong>Thank you!</strong> We've received your message and will be in touch soon.</p>
+  </div>
+</div>

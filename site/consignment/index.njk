@@ -1,0 +1,45 @@
+---
+layout: layouts/base.njk
+pageTitle: "Consignment Shops in Schuylkill County, PA"
+description: "Browse consignment shops and resale stores in Schuylkill County, Pennsylvania. Formal wear, vintage clothing, and upscale resale in the Coal Region."
+---
+
+<div class="container">
+  {% set breadcrumbs = [{label: "Consignment Shops"}] %}
+  {% include "components/breadcrumbs.njk" %}
+
+  <h1>Consignment Shops in Schuylkill County</h1>
+  <p class="page-intro">
+    Looking to buy quality items at a fraction of retail, or consign your own pieces? These local consignment shops offer everything from formal wear to vintage clothing.
+  </p>
+
+  {% set items = businesses.byCategory["consignment"].items %}
+  {% for group in items | by_city %}
+    <div class="city-section">
+      <h2>{{ group.city }}</h2>
+      <div class="card-grid">
+        {% for item in group.items %}
+          {% include "components/listing-card.njk" %}
+        {% endfor %}
+      </div>
+    </div>
+  {% endfor %}
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Consignment Shops in Schuylkill County, PA",
+  "numberOfItems": {{ items.length }},
+  "itemListElement": [
+    {% for item in items %}
+    {
+      "@type": "ListItem",
+      "position": {{ loop.index }},
+      "url": "{{ site.url }}{{ item.url }}"
+    }{% if not loop.last %},{% endif %}
+    {% endfor %}
+  ]
+}
+</script>

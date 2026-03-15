@@ -1,0 +1,45 @@
+---
+layout: layouts/base.njk
+pageTitle: "Thrift Stores in Schuylkill County, PA"
+description: "Find thrift stores in Schuylkill County, Pennsylvania. Goodwill, Salvation Army, and independent thrift shops across the Coal Region."
+---
+
+<div class="container">
+  {% set breadcrumbs = [{label: "Thrift Stores"}] %}
+  {% include "components/breadcrumbs.njk" %}
+
+  <h1>Thrift Stores in Schuylkill County</h1>
+  <p class="page-intro">
+    From national chains like Goodwill and the Salvation Army to independent nonprofit shops, Schuylkill County has plenty of options for bargain hunters. Many of these stores support local communities and charitable organizations.
+  </p>
+
+  {% set items = businesses.byCategory["thrift-stores"].items %}
+  {% for group in items | by_city %}
+    <div class="city-section">
+      <h2>{{ group.city }}</h2>
+      <div class="card-grid">
+        {% for item in group.items %}
+          {% include "components/listing-card.njk" %}
+        {% endfor %}
+      </div>
+    </div>
+  {% endfor %}
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Thrift Stores in Schuylkill County, PA",
+  "numberOfItems": {{ items.length }},
+  "itemListElement": [
+    {% for item in items %}
+    {
+      "@type": "ListItem",
+      "position": {{ loop.index }},
+      "url": "{{ site.url }}{{ item.url }}"
+    }{% if not loop.last %},{% endif %}
+    {% endfor %}
+  ]
+}
+</script>
